@@ -1,38 +1,35 @@
-![Abstract terminal-inspired banner connecting software, AI, mobile, and geospatial systems](assets/profile-banner.png)
-
-# Ryan Xing
-
-Computer science at Vanderbilt. I build full-stack products, AI systems, developer tools, and mobile software.
-
-Currently researching how coding agents explain decisions to developers. Open to Summer 2027 software engineering internships.
-
-[Portfolio](https://ryansxing.com) · [LinkedIn](https://www.linkedin.com/in/ryan-xing) · [Email](mailto:ryanxing06@gmail.com) · [Résumé](https://ryansxing.com/resume.pdf)
-
-## Selected work
-
-**[WildfireOps](https://github.com/RyanSXing/wildfire-operation-planner)** — Replayable wildfire decision-support simulation for incident ranking, closure-aware routing, and auditable crew allocation.<br>`Python` `FastAPI` `React` `PostGIS` `OR-Tools`
-
-<a href="https://github.com/RyanSXing/wildfire-operation-planner">
-  <img src="assets/wildfireops.png" alt="WildfireOps decision exercise showing an allocation plan over a mapped wildfire scenario">
+<a href="https://ryansxing.com/">
+  <img src="assets/garden.svg" width="100%" alt="Visit my portfolio, a cherry blossom garden with a corgi overlooking Vanderbilt’s West End Tower">
 </a>
 
-**[Code Trace Studio](https://github.com/RyanSXing/CodeTrace-Studio)** — Browser IDE that makes parsing, AST construction, and program execution visible step by step.<br>`Python` `Flask` `React` `PLY`
+# Hi, I’m Ryan Xing
 
-**[Peptide Tracker](https://github.com/RyanSXing/peptide-tracker)** — Offline-first SwiftUI app for protocols, inventory, reminders, and pharmacokinetic concentration modeling.<br>`Swift` `SwiftUI` `Firebase`
+I’m a computer science student at **Vanderbilt**. In the **MIND Lab**, I study whether AI coding assistants wait for a developer’s approval before making changes.
 
-**[Agentic Workflow Platform](https://github.com/RyanSXing/agentic-workflow-platform)** — Governed multi-agent evaluation with typed handoffs, privacy controls, audit trails, and regression gates.<br>`Python` `LangGraph` `FastAPI` `PostgreSQL` `React`
+I’m building a tool at **MasterBorn** that lets people search their contacts in plain English. In summer 2027, I’ll join **Google** as a software engineering intern.
 
-## Toolkit
+[Portfolio](https://ryansxing.com/) &nbsp;·&nbsp; [Résumé](https://ryansxing.com/resume.pdf) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ryan-xing) &nbsp;·&nbsp; [Email](mailto:ryanxing06@gmail.com)
+
+## Selected projects
 
 <p>
-  <img src="assets/icons/python.svg" alt="Python" title="Python" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/icons/react.svg" alt="React" title="React" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/icons/fastapi.svg" alt="FastAPI" title="FastAPI" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="32" height="32">&nbsp;&nbsp;
-  <img src="assets/icons/swift.svg" alt="Swift" title="Swift" width="32" height="32">
+  <a href="https://github.com/RyanSXing/hospital-surge-planner"><img align="left" src="assets/hospital.svg" width="48" alt=""><strong>AEGIS</strong></a> &nbsp;·&nbsp; <a href="https://ryansxing.com/videos/hospital-surge-simulator-demo.mp4">Watch the demo</a><br>
+  A hospital staffing simulator for 54,000+ virtual patients. Winner of HackTN’s healthcare track.<br>
+  <sub>SimPy · FastAPI · PostgreSQL · React</sub>
 </p>
 
-<p><strong>Languages:</strong> Python, TypeScript, JavaScript, Swift, Java, SQL<br><strong>Frameworks and systems:</strong> React, Next.js, FastAPI, React Native, PyTorch, PostgreSQL, Docker</p>
+<p>
+  <a href="https://github.com/RyanSXing/CodeTrace-Studio"><img align="left" src="assets/terminal.svg" width="48" alt=""><strong>Code Trace Studio</strong></a> &nbsp;·&nbsp; <a href="https://mini-language-interpreter.vercel.app/">Try it live</a><br>
+  Watch an interpreter build a syntax tree and track how variables change as your code runs.<br>
+  <sub>Python · Flask · React · Monaco Editor</sub>
+</p>
+
+<p>
+  <a href="https://github.com/RyanSXing/wildfire-operation-planner"><img align="left" src="assets/wildfire.svg" width="48" alt=""><strong>WildfireOps</strong></a> &nbsp;·&nbsp; <a href="https://github.com/RyanSXing/wildfire-operation-planner#screenshots">View the maps</a><br>
+  See how a road closure changes crew assignments in a simulation of the 2024 Park Fire.<br>
+  <sub>OR-Tools · PostGIS · MapLibre · React</sub>
+</p>
+
+---
+
+I built [my portfolio](https://ryansxing.com/) in Three.js. Click the old computer to look around, or play with the corgi.
